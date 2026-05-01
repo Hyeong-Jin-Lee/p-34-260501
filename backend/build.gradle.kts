@@ -44,7 +44,6 @@ dependencies {
 
 	//코틀린
 	implementation("org.jetbrains.kotlin:kotlin-reflect")
-	implementation(kotlin("stdlib-jdk8"))
 	testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
 
 	annotationProcessor("org.projectlombok:lombok")
